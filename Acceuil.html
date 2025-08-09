@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BonPlan Tunisie - Accueil</title>
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="main.css">
 </head>
 
 <body>
@@ -31,12 +31,11 @@
             </div>
         </nav>
 
-        <div class="hero">
-    <h1>Découvrez le Paradis</h1>
-    <p>Découvrez les meilleurs offres des séjours en tunisie et planifier votre prochain voyage</p>
-    <a href="#" class="btn">Je Découvre</a>
-</div>
-
+        <div class="hero fade-in">
+            <h1>Découvrez le Paradis</h1>
+            <p>Découvrez les meilleurs offres des séjours en Tunisie et planifiez votre prochain voyage</p>
+            <a href="sejours.html" class="btn">Je Découvre</a>
+        </div>
 
         <footer>
             <div class="footer-content">
@@ -48,13 +47,11 @@
                 </ul>
             </div>
         </footer>
-
     </div>
 
     <script>
         function myMenuFunction() {
             var i = document.getElementById("navMenu");
-
             if(i.className === "nav-menu") {
                 i.className += " responsive";
             } else {
@@ -62,23 +59,28 @@
             }
         }
 
-    
+        // Hero background image rotation
+        const heroSection = document.querySelector('.hero');
+        const heroImages = [
+            'carthage.jpg',
+            'balade.jpg',
+            'thecliff.jpg'
+        ];
+        let currentIndex = 0;
+
+        function changeHeroBackground() {
+            heroSection.style.backgroundImage = `url(${heroImages[currentIndex]})`;
+            currentIndex = (currentIndex + 1) % heroImages.length;
+        }
+
+        // Initialize first image
+        changeHeroBackground();
+        
+        // Change background every 4 seconds
+        setInterval(changeHeroBackground, 4000);
+        
+        // Add smooth fade effect for background transitions
+        heroSection.style.transition = 'background-image 1s ease-in-out';
     </script>
-    <script>
-    const heroSection = document.querySelector('.hero');
-    const heroImages = [
-        'carthage.jpg',
-        'balade.jpg',
-        'thecliff.jpg'
-    ];
-    let currentIndex = 0;
-
-    function changeHeroBackground() {
-        heroSection.style.backgroundImage = `url(${heroImages[currentIndex]})`;
-        currentIndex = (currentIndex + 1) % heroImages.length; // Cycle through images
-    }
-
-    setInterval(changeHeroBackground, 3000); // Change every 3 seconds
-</script>
 </body>
 </html>

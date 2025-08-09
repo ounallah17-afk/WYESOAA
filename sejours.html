@@ -5,185 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BonPlan Tunisie - Séjour en Tunisie</title>
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="Style.sejour.css">
-    <style>
-       * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: transparent;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-
-        .booking-container {
-            background: transparent;
-            border-radius: 16px;
-            padding: 32px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-            max-width: 1600px;
-            width: 100%;
-        }
-
-       
-
-        .form-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 24px;
-            margin-bottom: 32px;
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .form-label {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 8px;
-            font-weight: 600;
-            color: #faf3f6;
-            font-size: 20px;
-        }
-
-       
-
-        .form-input, .form-select {
-            height: 48px;
-            padding: 0 16px;
-            border: 2px solid #e5e7eb;
-            border-radius: 8px;
-            font-size: 16px;
-            transition: all 0.3s ease;
-            background: white;
-        }
-
-        .form-input:focus, .form-select:focus {
-            outline: none;
-            border-color: #0ea5e9;
-            box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
-        }
-
-        .search-button {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            background: linear-gradient(135deg, #0ea5e9, #0284c7);
-            color: white;
-            border: none;
-            padding: 16px 32px;
-            border-radius: 8px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            margin: 0 auto;
-            max-width: 200px;
-        }
-
-        .search-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(14, 165, 233, 0.3);
-        }
-
-        .search-button:active {
-            transform: translateY(0);
-        }
-
-        @media (max-width: 640px) {
-            .form-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .booking-container {
-                padding: 24px;
-            }
-            
-            h1 {
-                font-size: 1.5rem;
-            }
-        }
-
-        .results {
-            margin-top: 24px;
-            padding: 16px;
-            background: #f0f9ff;
-            border-radius: 8px;
-            border-left: 4px solid #0ea5e9;
-            display: none;
-        }
-
-        .results.show {
-            display: block;
-        }
-   
-.views {
-  padding: 2rem;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.avis {
-  text-align: center;
-  margin-bottom: 3rem;
-}
-
-.avis h1 {
-  font-size: 2.5rem;
-  font-weight: bold;
-  color: hsl(var(--foreground));
-  margin-bottom: 1rem;
-}
-
-.views {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2rem;
-}
-
-@media (min-width: 768px) {
-  .views {
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: auto 1fr;
-  }
-  
-  .avis {
-    grid-column: 1 / -1;
-  }
-}
-
-.avis-item {
-  background: #ffffff;
-  border: 1px solid hsl(var(--border));
-  border-radius: 0.5rem;
-  padding: 1.5rem;
-  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
-}
-
-.avis-item h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: hsl(var(--foreground));
-  margin-bottom: 1rem;
-}
-
-.avis-item p {
-  color: hsl(var(--muted-foreground));
-  line-height: 1.6;
-}
-    </style>
+    <link rel="stylesheet" href="main.css">
 </head>
 <body>
     <div class="wrapper">
@@ -197,162 +19,114 @@
                     <li><a href="sejours.html" class="link active">Séjour en Tunisie</a></li>
                     <li><a href="plan.html" class="link">Plan</a></li>
                     <li><a href="qui.html" class="link">Qui sommes-nous?</a></li>
-                    
                 </ul>
             </div>
             <div class="nav-button">
-                <button  class="btn white-btn" id="loginBtn" onclick="login()">Sign In</button>
-                <button   class="btn" id="registerBtn" onclick="register()"> <a href="test.html" ></a>Sign Up</button>
+                <button class="btn white-btn" id="loginBtn" onclick="login()">Sign In</button>
+                <button class="btn" id="registerBtn" onclick="register()">
+                    <a href="test.html"></a>Sign Up
+                </button>
             </div>
         </nav>
 
-       
-
- 
- <div class="single-hero-slide d-flex align-items-center justify-content-center">
-                <!-- Slide Img -->
-                <div class="slide-img bg-img"></div>
-                <div class="container">
-                    <div class="row justify-content-center">
-                        <div class="col-12 col-lg-9">
-                            <!-- Slide Content -->
-                            <div class="hero-slides-content" data-animation="fadeInUp" data-delay="100ms">
-                                <div class="line" data-animation="fadeInUp" data-delay="300ms"></div>
-                                <h2 data-animation="fadeInUp" data-delay="500ms">The Vacation Heaven</h2>
-                                <p data-animation="fadeInUp" data-delay="700ms">Découvrez des destinations extraordinaires et créez des souvenirs inoubliables.</p>
-         <div class="booking-container">
-      
-        
-        <form id="bookingForm">
-            <div class="form-grid">
-                <div class="form-group">
-                    <label class="form-label" for="destination">
-    
-                        Destination
-                    </label>
-                    <input 
-                        type="text" 
-                        id="destination" 
-                        class="form-input" 
-                        placeholder="Où souhaitez-vous aller?"
-                        required
-                    >
-                </div>
-
-                <div class="form-group">
-                    <label class="form-label" for="departure">
-                        
-                        Départ
-                    </label>
-                    <input 
-                        type="date" 
-                        id="departure" 
-                        class="form-input"
-                        required
-                    >
-                </div>
-
-                <div class="form-group">
-                    <label class="form-label" for="arrival">
-                       
-                        Arrivée
-                    </label>
-                    <input 
-                        type="date" 
-                        id="arrival" 
-                        class="form-input"
-                        required
-                    >
-                </div>
-
-                <div class="form-group">
-                    <label class="form-label" for="travelers">
-                       
-                        Voyageurs
-                    </label>
-                    <select id="travelers" class="form-select" required>
-                        <option value="">Nombre de voyageurs</option>
-                        <option value="1">1 Voyageur</option>
-                        <option value="2">2 Voyageurs</option>
-                        <option value="3">3 Voyageurs</option>
-                        <option value="4">4 Voyageurs</option>
-                        <option value="5">5 Voyageurs</option>
-                        <option value="6+">6+ Voyageurs</option>
-                    </select>
-                </div>
-            </div>
-
-            <button type="submit" class="search-button">
-               
-                Rechercher
-            </button>
-        </form>
-
-        <div id="results" class="results">
-            <h3>Résultats de recherche</h3>
-            <div id="resultContent"></div>
-        </div>
-    </div>
-
+        <div class="single-hero-slide d-flex align-items-center justify-content-center">
+            <!-- Slide Img -->
+            <div class="slide-img bg-img"></div>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-9">
+                        <!-- Slide Content -->
+                        <div class="hero-slides-content fade-in" data-animation="fadeInUp" data-delay="100ms">
+                            <div class="line" data-animation="fadeInUp" data-delay="300ms"></div>
+                            <h2 data-animation="fadeInUp" data-delay="500ms">The Vacation Heaven</h2>
+                            <p data-animation="fadeInUp" data-delay="700ms">Découvrez des destinations extraordinaires et créez des souvenirs inoubliables.</p>
+                            
+                            <div class="booking-container">
+                                <form id="bookingForm">
+                                    <div class="form-grid">
+                                        <div class="form-group">
+                                            <label class="form-label" for="destination">Destination</label>
+                                            <input type="text" id="destination" class="form-input" placeholder="Où souhaitez-vous aller?" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label" for="departure">Départ</label>
+                                            <input type="date" id="departure" class="form-input" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label" for="arrival">Arrivée</label>
+                                            <input type="date" id="arrival" class="form-input" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label" for="travelers">Voyageurs</label>
+                                            <select id="travelers" class="form-select" required>
+                                                <option value="">Nombre de voyageurs</option>
+                                                <option value="1">1 Voyageur</option>
+                                                <option value="2">2 Voyageurs</option>
+                                                <option value="3">3 Voyageurs</option>
+                                                <option value="4">4 Voyageurs</option>
+                                                <option value="5">5 Voyageurs</option>
+                                                <option value="6+">6+ Voyageurs</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="search-button">Rechercher</button>
+                                </form>
+                                
+                                <div id="results" class="results">
+                                    <h3>Résultats de recherche</h3>
+                                    <div id="resultContent"></div>
+                                </div>
                             </div>
-                         </div>
+                        </div>
                     </div>
                 </div>
- 
+            </div>
+        </div>
 
-  <div class="room-container">
-    <div class="room-card">
-      <img src="Dar omi Zarzis.jpg" alt="Deluxe Room">
-      <h3>Dar Omi</h3>
-      <p>Dar Oomi, c’est une maison d’exception au grand cœur, fière de ses racines et de son histoire</p>
-       <button class="book-button">Plus Détails</button>
-    </div>
-    <div class="room-card">
-      <img src="Dar zmen bizerte.jpg" alt="Double Suite">
-      <h3>Dar Zmen</h3>
-      <p>Dar Zmen à Ras Jbal est une destination incontournable pour ceux qui cherchent à découvrir la beauté naturelle et le patrimoine culturel de Bizerte. 
-       cet endroit offre une Séjour mémorable.</p>
-      <button class="book-button">Plus Détails</button>
-    </div>
-   
-     <div class="room-card">
-        <img src="dar jamila.jpg" alt="">
-        <h3>Dar Jamila</h3>
-        <p>Dar Jamila à El Mahdia est une destination idéale pour ceux qui souhaitent découvrir la beauté de la côte tunisienne tout en profitant d'un cadre culturel riche. </p>
-        
-        <button class="book-button">Plus Détails</button>
-    </div>
-     <div class="room-card">
-        <img src="dar-el-cap.jpg" alt="">
-        <h3>Dar El Cap</h3>
-        <p>Dar El Cap est construit dans la montagne, face à l'océan Méditerranée, situé dans sa propre étendue de jardins et de grands espaces ouverts.</p>
-        <button class="book-button">Plus Détails</button>
-    </div>
-  </div>
- 
-    <div class="views">
+        <div class="room-container">
+            <div class="room-card fade-in">
+                <img src="Dar omi Zarzis.jpg" alt="Dar Omi - Maison d'hôtes Zarzis">
+                <h3>Dar Omi</h3>
+                <p>Dar Oomi, c'est une maison d'exception au grand cœur, fière de ses racines et de son histoire</p>
+                <button class="book-button">Plus Détails</button>
+            </div>
+            <div class="room-card fade-in">
+                <img src="Dar zmen bizerte.jpg" alt="Dar Zmen - Bizerte">
+                <h3>Dar Zmen</h3>
+                <p>Dar Zmen à Ras Jbal est une destination incontournable pour ceux qui cherchent à découvrir la beauté naturelle et le patrimoine culturel de Bizerte. Cet endroit offre une Séjour mémorable.</p>
+                <button class="book-button">Plus Détails</button>
+            </div>
+            <div class="room-card fade-in">
+                <img src="dar jamila.jpg" alt="Dar Jamila - El Mahdia">
+                <h3>Dar Jamila</h3>
+                <p>Dar Jamila à El Mahdia est une destination idéale pour ceux qui souhaitent découvrir la beauté de la côte tunisienne tout en profitant d'un cadre culturel riche.</p>
+                <button class="book-button">Plus Détails</button>
+            </div>
+            <div class="room-card fade-in">
+                <img src="dar-el-cap.jpg" alt="Dar El Cap - Vue océan">
+                <h3>Dar El Cap</h3>
+                <p>Dar El Cap est construit dans la montagne, face à l'océan Méditerranée, situé dans sa propre étendue de jardins et de grands espaces ouverts.</p>
+                <button class="book-button">Plus Détails</button>
+            </div>
+        </div>
+
+        <div class="views">
             <div class="avis">
                 <h1>AVIS CLIENTS</h1>
             </div>
-            <div class="avis-item">
+            <div class="avis-item fade-in">
                 <h3>Superbe expérience!</h3>
                 <p>"Nous avons passé un week-end merveilleux dans cette maison d'hôtes. L'accueil était chaleureux, et les chambres étaient impeccables. Le petit déjeuner fait maison était un vrai régal !"</p>
             </div>
-            <div class="avis-item">
+            <div class="avis-item fade-in">
                 <h3>Un Havre De Paix</h3>
                 <p>"Cette maison d'hôtes est un véritable coin de paradis. Le jardin est magnifique et très bien entretenu. Les hôtes sont très attentifs et nous ont donné de bonnes recommandations pour explorer la région."</p>
             </div>
-            <div class="avis-item">
+            <div class="avis-item fade-in">
                 <h3>Ambiance conviviale</h3>
                 <p>"Nous avons adoré notre séjour ici, nous avons eu l'occasion de discuter avec d'autres voyageurs. Les soirées autour de la cheminée étaient mémorables."</p>
             </div>
         </div>
- 
- 
-
-</body>
-</html>
-
 
         <footer>
             <div class="footer-content">
@@ -365,5 +139,60 @@
             </div>
         </footer>
     </div>
+
+    <script>
+        function myMenuFunction() {
+            var i = document.getElementById("navMenu");
+            if(i.className === "nav-menu") {
+                i.className += " responsive";
+            } else {
+                i.className = "nav-menu";
+            }
+        }
+        
+        // Form submission handler
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const results = document.getElementById('results');
+            const resultContent = document.getElementById('resultContent');
+            
+            // Simple form validation and result display
+            const destination = document.getElementById('destination').value;
+            const departure = document.getElementById('departure').value;
+            const arrival = document.getElementById('arrival').value;
+            const travelers = document.getElementById('travelers').value;
+            
+            if (destination && departure && arrival && travelers) {
+                resultContent.innerHTML = `
+                    <p><strong>Recherche en cours pour:</strong></p>
+                    <p>Destination: ${destination}</p>
+                    <p>Du ${departure} au ${arrival}</p>
+                    <p>Nombre de voyageurs: ${travelers}</p>
+                    <p><em>Nos meilleurs offres arrivent...</em></p>
+                `;
+                results.classList.add('show');
+            }
+        });
+        
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all animatable elements
+        document.querySelectorAll('.room-card, .avis-item').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
 </body>
 </html>
